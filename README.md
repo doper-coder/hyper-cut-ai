@@ -58,7 +58,14 @@ A minimal, agentic video editor featuring conventional multi-track non-linear ed
 ## 🚀 Running the Project
 
 ```bash
+npm install
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## 📄 License
+
+MIT © 2026 Oualid Benrhazala — see [LICENSE](LICENSE).
